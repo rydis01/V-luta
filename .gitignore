@@ -1,0 +1,9 @@
+# Hemligheter, INGEN versionshantering
+configDatabase.properties
+
+# Byggfiler
+g5/target/
+
+# Mac och IntelliJ
+.DS_Store
+.idea/
