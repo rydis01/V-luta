@@ -13,8 +13,8 @@ public class CountryClient {
     private final RestClient restClient;
 
     // Spring Boot injicerar RestClient.Builder automatiskt vid uppstart
-    public CountryClient(RestClient.Builder builder) {
-        this.restClient = builder
+    public CountryClient() {
+        this.restClient = RestClient.builder()
                 .baseUrl("https://countries.dev")
                 .build();
     }
