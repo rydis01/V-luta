@@ -14,6 +14,6 @@ public record Hourly(
         @JsonProperty("wind_speed_10m")
         List<Double> windSpeed,
 
-        List<Double> precipitation // Total (rain + showers + snow) according to Open-Meteo
+        List<Double> precipitation // regn, skurar och snö sammanlagt, i mm
 ) {
 }
