@@ -6,11 +6,11 @@ import org.springframework.web.client.RestClient;
 import java.time.LocalDate;
 
 /**
- * Hämtar strikt följande från open-meteo API:
+ * Hämtar väderprognoser från Open-Meteo.
  *
- * Dagligfakta - UV maxIndex, Soltimmar
+ * Per dag: högsta UV-index och soltid i sekunder.
  *
- * Timfakta - marktemperatur, vind, och sammanlagt regn, snö osv.
+ * Per timme: lufttemperatur (°C), vind (km/h) och nederbörd (mm).
  */
 @Component
 public class WeatherClient {
@@ -24,7 +24,10 @@ public class WeatherClient {
     }
 
     /**
-     * Hämtar väderdata för en stad utifrån kordinater.
+     * Hämtar väderdata för en plats utifrån koordinater.
+     *
+     * @param startDate första dagen, inräknad
+     * @param endDate sista dagen, inräknad
      */
     public WeatherResponse getWeatherDataCity(
             double latitude,
